@@ -1,1 +1,2 @@
-Welcome to the LCD_verk wiki!
+# lcd vekefni
+[https://github.com/OmarAltabbaa/LCD_verk/blob/master/lcd.mp4](lcd)
