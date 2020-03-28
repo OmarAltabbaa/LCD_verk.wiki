@@ -1,0 +1,1 @@
+## 1.Hvað er hægt að gera með L293D?
